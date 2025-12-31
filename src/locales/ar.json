@@ -1,0 +1,534 @@
+{
+    "common": {
+        "welcome": "مرحباً",
+        "login": "تسجيل الدخول",
+        "logout": "تسجيل خروج",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "submit": "إرسال",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "actions": "إجراءات",
+        "confirm": "تأكيد",
+        "search": "بحث...",
+        "loading": "جاري التحميل...",
+        "no_data": "لا توجد بيانات",
+        "portal_nav": "تصفح البوابة",
+        "portal_desc": "الانتقال إلى تسجيل الدخول أو لوحة التحكم.",
+        "close": "إغلاق",
+        "status": {
+            "pending": "قيد الانتظار",
+            "processing": "قيد المعالجة",
+            "blocked": "محظور",
+            "completed": "مكتمل",
+            "cancelled": "ملغي",
+            "open": "مفتوح",
+            "in_progress": "قيد التنفيذ",
+            "resolved": "تم الحل",
+            "paid": "مدفوع",
+            "unpaid": "غير مدفوع"
+        }
+    },
+    "nav": {
+        "dashboard": "لوحة التحكم",
+        "branches": "الفروع",
+        "employees": "الموظفين",
+        "services": "الخدمات",
+        "clients": "العملاء",
+        "tickets": "التذاكر",
+        "finance": "المالية",
+        "global_tickets": "تذاكر المركز",
+        "settings": "الإعدادات",
+        "admin_section": "الإدارة",
+        "workspace_section": "مساحة العمل",
+        "client_section": "العميل",
+        "my_dashboard": "لوحة التحكم",
+        "new_request": "طلب جديد",
+        "support_requests": "طلبات الدعم",
+        "raise_ticket": "إنشاء تذكرة",
+        "system_name": "نظام سند",
+        "portal_name": "مركز سند"
+    },
+    "dashboard": {
+        "total_branches": "إجمالي الفروع",
+        "total_employees": "إجمالي الموظفين",
+        "active_tickets": "التذاكر النشطة",
+        "total_clients": "إجمالي العملاء",
+        "recent_activity": "النشاط الحديث",
+        "recent_activity_desc": "أحدث المعاملات المالية وفواتير النظام.",
+        "quick_actions": "إجراءات سريعة",
+        "pending_support": "دعم معلق",
+        "latest_support": "أحدث طلبات الدعم"
+    },
+    "branches": {
+        "title": "إدارة الفروع",
+        "create_new": "إنشاء فرع جديد",
+        "name": "اسم الفرع",
+        "code": "كود الفرع",
+        "location": "الموقع",
+        "theme_color": "لون السمة",
+        "manager": "المدير"
+    },
+    "employees": {
+        "title": "إدارة الموظفين",
+        "create_new": "إضافة موظف",
+        "full_name": "الاسم الكامل",
+        "id": "معرف الموظف",
+        "role": "الدور",
+        "branch": "الفرع",
+        "transfer": "نقل الفرع",
+        "status": "الحالة",
+        "workspace": "مساحة العمل",
+        "my_dashboard": "لوحة التحكم",
+        "my_works": "أعمالي",
+        "my_invoices": "فواتيري",
+        "my_clients": "عملائي",
+        "finance": "المالية",
+        "support_requests": "طلبات الدعم",
+        "new_request": "طلب جديد",
+        "sign_out": "تسجيل خروج",
+        "client_section": "العميل",
+        "admin_section": "الإدارة",
+        "workspace_section": "مساحة العمل",
+        "welcome_back": "مرحباً بك",
+        "branch_status": "إليك ملخص لما يحدث في فرعك اليوم.",
+        "stats": {
+            "processing": "قيد المعالجة",
+            "active_services": "خدمات جارية حالياً",
+            "pending": "معلق",
+            "waiting_action": "بانتظار إجراء",
+            "completed": "مكتمل",
+            "finished_services": "خدمات منجزة"
+        },
+        "recent_work": "الأعمال النشطة حديثاً",
+        "view_all": "عرض الكل",
+        "click_view": "انقر لعرض الخطوات والمستندات",
+        "no_active_tickets": "لا توجد تذاكر نشطة.",
+        "start_new": "بدء خدمة جديدة",
+        "my_support_requests": "طلبات الدعم الخاصة بي",
+        "unknown_service": "خدمة غير معروفة",
+        "unknown_client": "عميل غير معروف",
+        "daily_works_title": "أعمالي اليومية",
+        "daily_works_desc": "إدارة خدمات العملاء الجارية وتتبع تقدمها.",
+        "new_service": "خدمة جديدة",
+        "raise_ticket_title": "إنشاء تذكرة خدمة جديدة",
+        "raise_ticket_desc": "أرشد العميل خلال عملية اختيار الخدمة.",
+        "search_client": "بحث عن اسم العميل...",
+        "steps": {
+            "client": "العميل",
+            "service": "الخدمة",
+            "review": "مراجعة"
+        },
+        "tabs": {
+            "ongoing": "جاري",
+            "new": "جديد",
+            "completed": "مكتمل"
+        },
+        "no_ongoing": "لا توجد أعمال جارية.",
+        "no_new": "لا توجد طلبات جديدة معلقة.",
+        "no_completed": "لا يوجد سجل خدمات مكتملة بعد.",
+        "pick_new": "اختر طلباً جديداً أو أنشئ واحداً للبدء!",
+        "process_ticket": "معالجة التذكرة",
+        "created_at": "تاريخ الإنشاء",
+        "progress": "التقدم",
+        "admin_support": "تواصل مع الدعم الفني",
+        "support_modal": {
+            "title": "تواصل مع الدعم الفني",
+            "desc": "استخدم هذا للإبلاغ عن مشاكل النظام، أو الحالات العاجلة، أو المساعدة في الحساب.",
+            "subject": "الموضوع",
+            "subject_placeholder": "مثال: لا يمكنني الوصول للطابعة",
+            "priority": "الأولوية",
+            "priority_options": {
+                "low": "منخفض - استفسار",
+                "normal": "عادي - مشكلة قياسية",
+                "high": "مرتفع - عاجل",
+                "urgent": "حرج - مانع للعمل"
+            },
+            "message": "الرسالة",
+            "message_placeholder": "صف المشكلة بالتفصيل...",
+            "cancel": "إلغاء",
+            "send": "إرسال الطلب",
+            "success_title": "تم إرسال الطلب",
+            "success_desc": "تم إشعار المسؤول بمشكلتك.",
+            "error_title": "خطأ"
+        }
+    },
+    "tickets": {
+        "title": "إدارة التذاكر",
+        "status_pending": "قيد الانتظار",
+        "status_processing": "قيد المعالجة",
+        "status_blocked": "محظور",
+        "status_completed": "مكتمل",
+        "status_in_progress": "قيد التنفيذ",
+        "status_resolved": "تم الحل",
+        "report_issue": "إبلاغ عن مشكلة",
+        "issue_text": "وصف المشكلة"
+    },
+    "client_ticket": {
+        "login_required": "يرجى تسجيل الدخول لعرض التذاكر الخاصة بك.",
+        "no_id": "لم يتم تحديد معرف التذكرة.",
+        "not_found": "التذكرة غير موجودة",
+        "uploaded_docs": "المستندات المرفقة",
+        "required_docs": "المستندات المطلوبة",
+        "no_docs_uploaded": "لم يتم إرفاق أي مستندات",
+        "steps_history": "سجل الخطوات",
+        "started": "بدأ في",
+        "queue_number": "رقم الدور",
+        "status": {
+            "completed": "تم إنجاز الخدمة",
+            "cancelled": "تم إلغاء الخدمة",
+            "in_progress": "قيد التنفيذ"
+        },
+        "messages": {
+            "completed_title": "اكتملت جميع الخطوات",
+            "completed_desc": "تم إنجاز طلب الخدمة الخاص بك بنجاح.",
+            "cancelled_title": "تم إلغاء الطلب",
+            "cancelled_desc": "تم إلغاء هذا الطلب.",
+            "processing": "جاري المعالجة..."
+        },
+        "documents": {
+            "uploaded": "المستندات المرفوعة",
+            "required": "المستندات المطلوبة",
+            "none": "لم يتم رفع أي مستندات",
+            "view": "عروض",
+            "id_copy": "نسخة الهوية / جواز السفر",
+            "application_form": "نموذج الطلب",
+            "proof_of_payment": "إثبات الدفع",
+            "process_view": {
+                "workflow": "سير العمل",
+                "digital_folder": "الملفات الرقمية",
+                "required_checklist": "المستندات المطلوبة",
+                "additional_files": "ملفات إضافية",
+                "step_actions": "إجراءات الخطوة",
+                "add_note": "أضف ملاحظات أو تعليقات حول هذه الخطوة...",
+                "complete_step": "إكمال الخطوة وحفظ الملاحظة",
+                "mark_completed": "تحديد كمكتمل",
+                "completed": "مكتمل",
+                "blocked": "التذكرة محظورة",
+                "blocked_msg": "هناك مشكلة معلقة تم الإبلاغ عنها. يرجى حلها قبل المتابعة.",
+                "pending_upload": "بانتظار الرفع",
+                "view": "عرض",
+                "generate_invoice": "إصدار فاتورة",
+                "collect_payment": "تحصيل الدفع",
+                "paid": "مدفوع",
+                "add_optional_doc": "إضافة مستند اختياري"
+            }
+        }
+    },
+    "finance": {
+        "title": "نظرة عامة مالية",
+        "desc": "تتبع المدفوعات والفواتير لفرعك.",
+        "total_revenue": "إجمالي الإيرادات",
+        "pending_payments": "مدفوعات معلقة",
+        "completed_works": "أعمال مكتملة",
+        "total_invoices": "إجمالي الفواتير",
+        "recent_transactions": "المعاملات الأخيرة",
+        "invoice_details": "تفاصيل الفاتورة",
+        "view_download": "عرض وتحميل الفاتورة",
+        "print_download": "طباعة / تحميل PDF",
+        "close": "إغلاق",
+        "invoice": "فاتورة",
+        "bill_to": "فاتورة إلى",
+        "description": "الوصف",
+        "amount": "المبلغ",
+        "subtotal": "المجموع الفرعي",
+        "discount": "الخصم",
+        "tax": "الضريبة",
+        "total": "الإجمالي",
+        "notes": "ملاحظات",
+        "thank_you": "شكراً لتعاملكم معنا!"
+    },
+    "client_dashboard": {
+        "title": "لوحة تحكم العميل",
+        "welcome": "تتبع طلباتك وحالتها والمستندات الخاصة بك.",
+        "new_request": "طلب خدمة جديدة",
+        "tabs": {
+            "overview": "نظرة عامة",
+            "services": "الخدمات",
+            "documents": "المستندات",
+            "finance": "المالية"
+        },
+        "stats": {
+            "active_requests": "الطلبات النشطة",
+            "completed_services": "الخدمات المكتملة",
+            "pending_actions": "إجراءات معلقة"
+        },
+        "recent_activity": "النشاط الحديث",
+        "no_active_requests": "لا توجد طلبات نشطة.",
+        "start_new_app": "ابدأ طلب جديد",
+        "current_step": "الخطوة الحالية",
+        "view_details": "عرض التفاصيل",
+        "details": "التفاصيل",
+        "updated": "تحديث",
+        "id": "المعرف"
+    },
+    "client_documents": {
+        "no_docs": "لا توجد مستندات متاحة",
+        "error_open": "تعذر فتح المستند."
+    },
+    "client_finance": {
+        "invoice_number": "رقم الفاتورة",
+        "date": "التاريخ",
+        "amount": "المبلغ",
+        "status": "الحالة",
+        "actions": "الإجراءات",
+        "pay_now": "ادفع الآن",
+        "receipt": "الإيصال",
+        "invoice_details": "تفاصيل الفاتورة",
+        "view_download": "عرض وتحميل الإيصال",
+        "close": "إغلاق",
+        "print_pdf": "طباعة / PDF",
+        "no_invoices": "لا توجد فواتير",
+        "status_paid": "مدفوع",
+        "status_unpaid": "غير مدفوع"
+    },
+    "admin_employees": {
+        "table": {
+            "unassigned": "غير معين",
+            "are_you_sure": "هل أنت متأكد أنك تريد حذف هذا الموظف؟",
+            "no_employees": "لم يتم العثور على موظفين."
+        },
+        "form": {
+            "assign_branch": "تعيين الفرع",
+            "auto_id": "معرف الموظف (تلقائي)",
+            "auto_id_desc": "يتم إنشاؤه تلقائياً بناءً على كود الفرع.",
+            "select_branch": "اختر فرعاً",
+            "create_btn": "إنشاء موظف",
+            "update_btn": "تحديث الموظف",
+            "transfer_confirm": "نقل الموظف إلى {branch}؟"
+        },
+        "toasts": {
+            "created": "تم إنشاء الموظف",
+            "created_desc": "تم إنشاء حساب المستخدم بنجاح.",
+            "updated": "تم تحديث الموظف",
+            "updated_desc": "تم حفظ التغييرات بنجاح.",
+            "error_title": "خطأ",
+            "failed_create": "فشل إنشاء الموظف."
+        }
+    },
+    "admin_branches": {
+        "title": "إدارة الفروع",
+        "desc": "إنشاء وتحديث وإدارة فروع مركز الخدمة الخاص بك.",
+        "create_new": "إنشاء فرع جديد",
+        "table": {
+            "name": "اسم الفرع",
+            "code": "الكود",
+            "color": "اللون",
+            "location": "الموقع",
+            "are_you_sure": "هل أنت متأكد أنك تريد حذف هذا الفرع؟",
+            "no_branches": "لم يتم العثور على فروع. أنشئ فرعاً أعلاه."
+        },
+        "form": {
+            "name_label": "اسم الفرع",
+            "code_label": "كود الفرع",
+            "location_label": "الموقع",
+            "brand_color": "لون العلامة التجارية",
+            "preview": "معاينة",
+            "update_btn": "تحديث الفرع",
+            "create_btn": "إنشاء الفرع",
+            "placeholders": {
+                "name": "مثال: مركز تمكين",
+                "code": "TMKN",
+                "location": "مسقط"
+            }
+        },
+        "dialog": {
+            "edit_title": "تعديل الفرع",
+            "create_title": "إنشاء فرع جديد",
+            "edit_desc": "تحديث تفاصيل هذا الفرع. انقر فوق حفظ عند الانتهاء.",
+            "create_desc": "أضف فرعاً جديداً للنظام. سيسمح هذا بتعيين الموظفين إليه."
+        },
+        "toasts": {
+            "created": "تم إنشاء الفرع",
+            "created_desc": "تم إنشاء الفرع {name}.",
+            "updated": "تم تحديث الفرع",
+            "updated_desc": "تم حفظ التغييرات بنجاح.",
+            "deleted": "تم حذف الفرع",
+            "deleted_desc": "تمت إزالة الفرع.",
+            "error_title": "خطأ"
+        }
+    },
+    "admin_services": {
+        "title": "إدارة الخدمات",
+        "desc": "تحديد الخدمات وسير العمل والمستندات المطلوبة.",
+        "create_new": "إنشاء خدمة جديدة",
+        "table": {
+            "name": "اسم الخدمة",
+            "price": "السعر",
+            "complexity": "التعقيد",
+            "steps_count": "{{count}} خطوات",
+            "docs_count": "{{count}} مستندات",
+            "are_you_sure": "هل أنت متأكد أنك تريد حذف هذه الخدمة؟",
+            "no_services": "لا توجد خدمات محددة."
+        },
+        "form": {
+            "name_en": "اسم الخدمة (إنجليزي)",
+            "name_ar": "اسم الخدمة (عربي)",
+            "price": "السعر الأساسي (ر.ع)",
+            "steps_section": "خطوات العملية",
+            "docs_section": "المستندات المطلوبة",
+            "add_step": "إضافة خطوة",
+            "add_doc": "إضافة مستند",
+            "step_title": "عنوان الخطوة",
+            "step_desc": "تفاصيل (اختياري)",
+            "doc_name": "اسم المستند (مثال: نسخة جواز السفر)",
+            "save_btn": "حفظ التغييرات",
+            "create_btn": "إنشاء الخدمة",
+            "no_steps": "لم يتم تحديد خطوات بعد.",
+            "no_docs": "لا توجد مستندات مطلوبة.",
+            "placeholders": {
+                "name_en": "مثال: Visa Renewal",
+                "name_ar": "مثال: تجديد التأشيرة"
+            }
+        },
+        "dialog": {
+            "edit_title": "تعديل الخدمة",
+            "create_title": "إنشاء خدمة جديدة",
+            "edit_desc": "تحديث سير العمل أو تفاصيل هذه الخدمة.",
+            "create_desc": "إضافة خدمة جديدة إلى دليل مركز الخدمات."
+        },
+        "toasts": {
+            "created": "تم إنشاء الخدمة",
+            "created_desc": "تمت إضافة خدمة جديدة إلى الدليل.",
+            "updated": "تم تحديث الخدمة",
+            "updated_desc": "تم حفظ تكوين الخدمة.",
+            "deleted": "تم حذف الخدمة",
+            "deleted_desc": "تمت إزالة الخدمة من الدليل.",
+            "error_title": "خطأ",
+            "failed_delete": "فشل حذف الخدمة."
+        }
+    },
+    "admin_clients": {
+        "title": "دليل العملاء",
+        "desc": "البحث والتحقق من تفاصيل العميل.",
+        "add_new": "إضافة عميل جديد",
+        "search_placeholder": "بحث بالاسم، البريد الإلكتروني...",
+        "table": {
+            "full_name": "الاسم الكامل",
+            "contact_info": "معلومات الاتصال",
+            "joined_date": "تاريخ الانضمام",
+            "actions": "إجراءات",
+            "email_hidden": "البريد مخفي",
+            "history": "السجل",
+            "loading": "جاري تحميل العملاء...",
+            "no_clients": "لم يتم العثور على عملاء."
+        },
+        "modal": {
+            "title": "سجل وتفاصيل العميل",
+            "tabs": {
+                "overview": "نظرة عامة",
+                "services": "الخدمات",
+                "documents": "المستندات",
+                "finance": "المالية"
+            },
+            "stats": {
+                "total_spent": "إجمالي المصروفات",
+                "total_services": "إجمالي الخدمات",
+                "joined_date": "تاريخ الانضمام",
+                "active": "نشط"
+            },
+            "contact": {
+                "title": "معلومات الاتصال",
+                "email": "البريد الإلكتروني",
+                "phone": "الهاتف",
+                "branch": "الفرع"
+            },
+            "empty": {
+                "services": "لا يوجد سجل خدمات.",
+                "documents": "لا توجد مستندات مرفوعة.",
+                "finance": "لا توجد فواتير."
+            },
+            "view_doc": "عرض المستند"
+        }
+    },
+    "service_catalog": {
+        "title": "خدماتنا",
+        "desc": "اكتشف مجموعة واسعة من الخدمات الحكومية والخاصة التي نقدمها لك بكل سهولة ويسر.",
+        "fast_track": "خدمة سريعة",
+        "steps": "خطوات",
+        "free": "مجاني",
+        "online_available": "متاح اونلاين",
+        "required_docs": "المستندات المطلوبة",
+        "more": "المزيد",
+        "applying": "جاري التقديم...",
+        "apply_now": "تقديم طلب",
+        "confirm_apply": "هل أنت متأكد من تقديم طلب لهذه الخدمة؟",
+        "success_title": "تم تقديم الطلب",
+        "success_desc": "تم إنشاء طلب الخدمة الخاص بك بنجاح.",
+        "error_title": "خطأ",
+        "error_desc": "فشل تقديم الطلب. يرجى المحاولة مرة أخرى.",
+        "no_services": "لا توجد خدمات متاحة حالياً."
+    },
+    "global_tickets": {
+        "title": "التذاكر الشاملة",
+        "desc": "إدارة وتتبع جميع تذاكر الخدمات عبر جميع الفروع.",
+        "search_placeholder": "بحث برقم التذكرة أو اسم العميل...",
+        "filter_branch": "تصفية حسب الفرع",
+        "all_branches": "كل الفروع",
+        "all_statuses": "كل الحالات",
+        "table": {
+            "ticket_id": "رقم التذكرة",
+            "service": "الخدمة",
+            "branch": "الفرع",
+            "client": "العميل",
+            "assigned_to": "مسند إلى",
+            "status": "الحالة",
+            "actions": "إجراءات",
+            "loading": "جاري تحميل التذاكر...",
+            "no_tickets": "لم يتم العثور على تذاكر.",
+            "unassigned": "غير مسند",
+            "view": "عرض",
+            "assigned_team": "فريق الفرع"
+        },
+        "timeline": "الجدول الزمني",
+        "created_at": "تاريخ الإنشاء",
+        "updated_at": "آخر تحديث",
+        "service_details": "تفاصيل الخدمة",
+        "assigned_team": "الفريق المسؤول",
+        "assigned_employee": "الموظف المسؤول",
+        "shared_team": "فريق الفرع (مشترك)",
+        "handler_note": "يتم التعامل مع هذه التذكرة من قبل فريق الفرع. لمزيد من التفاصيل، يرجى مراجعة سجلات سير العمل."
+    },
+    "admin_finance": {
+        "title": "نظرة عامة مالية",
+        "desc": "تتبع الإيرادات والفواتير عبر النظام.",
+        "stats": {
+            "total_invoices": "إجمالي الفواتير",
+            "pending_payments": "مدفوعات معلقة",
+            "total_revenue": "إجمالي الإيرادات"
+        },
+        "all_invoices": "كل الفواتير"
+    },
+    "admin_support": {
+        "title": "طلبات الدعم",
+        "desc": "إدارة طلبات المساعدة من الموظفين والفروع.",
+        "search_placeholder": "بحث في الطلبات...",
+        "response_prefix": "الرد:",
+        "resolved": "تم الحل",
+        "from": "من",
+        "filter_status": "تصفية الحالة",
+        "all_status": "كل الحالات",
+        "priority": {
+            "low": "منخفض",
+            "normal": "عادي",
+            "high": "مهم",
+            "urgent": "عاجل"
+        },
+        "no_requests": "لا توجد طلبات دعم.",
+        "request_details": "تفاصيل الطلب",
+        "toasts": {
+            "success": "تم بنجاح",
+            "updated": "تم تحديث طلب الدعم بنجاح.",
+            "error": "خطأ"
+        },
+        "dialog": {
+            "status": "الحالة",
+            "admin_response": "رد المسؤول",
+            "admin_response_placeholder": "اكتب ردك هنا...",
+            "close": "إغلاق",
+            "save_update": "حفظ وتحديث"
+        }
+    }
+}
